@@ -11,9 +11,9 @@
 
 ## Repository & File Structure
 ```text
-OOP_Project_BSE_A_G#23_25F-3055_25M-3036/
+The_Locker_Hiest
 ├── docs/
-│   ├── OOP_Project_Report.docx       
+│   ├── Report.docx       
 │   └── Class_Diagram.drawio          
 ├── src/
 │   ├── heist.h                      
